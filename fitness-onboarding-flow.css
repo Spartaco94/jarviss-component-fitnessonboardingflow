@@ -1,0 +1,59 @@
+```css
+:root {
+    --primary-color: #212121;
+    --secondary-color: #FFD700;
+    --text-color: #FFFFFF;
+}
+
+.fitness-onboarding {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.onboarding-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.quiz-container {
+    display: flex;
+    flex-direction: column;
+}
+
+.quiz-question {
+    background-color: rgba(255,255,255,0.1);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+}
+
+.quiz-option {
+    margin: 5px 0;
+    padding: 10px;
+    background-color: rgba(255,255,255,0.05);
+    border: 1px solid var(--secondary-color);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quiz-option:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.results-container {
+    background-color: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 8px;
+}
+```
